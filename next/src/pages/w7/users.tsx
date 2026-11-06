@@ -5,7 +5,7 @@ import UsersView from '@/components/admin/UsersView';
 export default function Week7UsersPage() {
   return (
     <AdminShell week={Week7} title="Users">
-      <UsersView/>
+      <UsersView editable={true}/>
     </AdminShell>
   );
 }
